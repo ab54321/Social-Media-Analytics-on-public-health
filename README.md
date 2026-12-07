@@ -1,64 +1,46 @@
-# 📊 Social Media Analytics on Public Health Using Power BI
+# Impact of Social Media on Health
 
-## 📌 Project Overview
+This Power BI project explores how social media usage affects health, sleep, mental well-being, and academic performance using a structured student-level dataset.
+​
 
-This project focuses on analyzing social media data related to public health using Microsoft Power BI. It aims to understand public discussions, health-related trends, audience engagement, and public awareness through interactive data visualizations and dashboards.
+# Project Overview
 
-The project transforms raw social media data into meaningful insights to explore how people engage with public health topics, identify trending health-related discussions, and understand public sentiment and awareness.
+- The dashboard analyzes records with fields including age, gender, academic level, country, average daily usage hours, most used platform, sleep hours per night, mental health score, academic impact, and overall impact.
+​- It is designed to uncover patterns between social media behavior and lifestyle outcomes through interactive visuals and summary cards.
+​
 
-## 🎯 Project Objectives
+# Dashboard Highlights
 
-- Analyze social media engagement on public health topics.
-- Identify trending health-related keywords and discussions.
-- Monitor likes, comments, shares, and audience engagement.
-- Explore public sentiment toward health-related issues.
-- Understand public awareness and discussion patterns.
-- Create interactive dashboards for data-driven insights.
+- Most used social media platforms across the dataset.
+​- Daily usage hours by country and demographic groups.
+​- Sleep pattern analysis linked to social media usage.
+​- Mental health and overall impact distribution as positive, neutral, or negative.
+​- Academic performance effects based on usage behavior.
+​
+# Tools Used
 
-## 🛠️ Tools & Technologies
+- Power BI for dashboard creation and interactive visualizations.
+- CSV dataset for data modeling and analysis.
+​- Data cleaning and transformation in Power Query.
 
-- **Microsoft Power BI** – Interactive dashboard development.
-- **Power Query** – Data cleaning and transformation.
-- **DAX** – Calculated measures and KPIs.
-- **Excel** – Data preparation and management.
-- **Data Visualization** – Charts, graphs, and interactive reports.
+# Key Insights
 
-## 🔍 Key Analysis Areas
+- Higher daily social media usage often appears alongside lower sleep hours and more negative overall impact labels in the dataset.
+​- The dataset also enables comparison across countries, genders, academic levels, and platforms to identify behavior trends.
+​
 
-1. **Engagement Analysis:** Analyze likes, comments, shares, and overall engagement.
-2. **Trend Analysis:** Identify popular public health topics and trending discussions.
-3. **Sentiment Analysis:** Explore positive, negative, and neutral opinions.
-4. **Keyword Analysis:** Identify frequently discussed health-related keywords.
-5. **Time-Based Analysis:** Monitor changes in public health discussions over time.
-6. **Platform Analysis:** Compare engagement across social media platforms, if platform data is available.
+# Files Included
 
-## 📈 Key Performance Indicators (KPIs)
+- Social_media_impact_on_life.csv – source dataset.
+​- Power BI dashboard screenshot / report preview.
+- Power BI project file (.pbix) if added to the repository.
 
-- Total Posts
-- Total Likes
-- Total Comments
-- Total Shares
-- Average Engagement Rate
-- Positive, Negative, and Neutral Sentiment Distribution
-- Most Discussed Health Topics
+# GitHub Description
 
-## 💡 Business & Analytical Insights
+Power BI dashboard analyzing the impact of social media on health, including usage habits, sleep patterns, academic effects, and mental well-being across countries and demographics.
 
-- Understand public engagement with health-related content.
-- Identify topics receiving the most attention.
-- Explore changes in public health discussions.
-- Understand audience reactions to health-related information.
-- Support public health awareness and communication strategies.
-
-## 🚀 Future Enhancements
-
-- Integrate real-time social media data.
-- Apply machine learning for advanced sentiment analysis.
-- Develop predictive analytics for emerging health trends.
-- Build more advanced interactive Power BI dashboards.
-
-## 👩‍💻 Author
-
-**Aarti Bakare**
-
-Aspiring Data Analyst | Power BI | SQL | Python | Data Visualization
+# How to Use
+- Download the dataset and Power BI project files.
+- Open the .pbix file in Power BI Desktop.
+- Explore filters, visuals, and KPIs to review insights.
+- Use the dashboard for portfolio presentation, learning, or data storytelling.
